@@ -61,6 +61,10 @@ This consists of four analytical pages namely:
 4. Operational Insights: This combines the performance of transactions with the support activity of customers. Five event categories were recorded and each of the category accounted for approximately one-fifth of the total event records. About 3,005 support events had missing customer-region information and were stored under an 'Unknown Region' field.
   <img width="669" height="375" alt="Screenshot 2026-12-04 121856" src="https://github.com/user-attachments/assets/bbeb0424-412f-4ddd-9b83-1348986041e9" />
 
+The complete interactive Power BI dashboard can be accessed below
+[Download the Power BI dashboard (.pbix)]
+(https://drive.google.com/drive/folders/1vH7U6E959MbYuZnQ6fqTZO1g5_tIwp7g)
+
 # KEY INSIGHTS
 The analysis carried out highlighted several area that needed the attention of the management.
 1. Declining transaction activity: The transactions completed declined by 55.2% between August 2026 and October 2026. 
